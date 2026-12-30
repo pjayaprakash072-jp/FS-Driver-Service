@@ -1,0 +1,27 @@
+const mongoose = require('mongoose');
+
+const driverSchema = new mongoose.Schema(
+  {
+    name:String,
+    email:{
+      type:String,
+      required:true
+    },
+    password:String,
+    phone:String,
+    status:{
+      type:String,
+      enum:["ONLINE","OFFLINE","BUSY"],
+      default:"OFFLINE"
+    },
+    currentLication:{
+      latitude: Number,
+      logitude: Number
+    }
+  },
+  {
+    timestamps:true
+  }
+)
+
+module.exports = mongoose.model("Driver",driverSchema);
