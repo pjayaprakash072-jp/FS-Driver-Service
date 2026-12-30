@@ -14,9 +14,9 @@ const driverSchema = new mongoose.Schema(
       enum:["ONLINE","OFFLINE","BUSY"],
       default:"OFFLINE"
     },
-    currentLication:{
+    currentLocation:{
       latitude: Number,
-      logitude: Number
+      longitude: Number
     }
   },
   {
